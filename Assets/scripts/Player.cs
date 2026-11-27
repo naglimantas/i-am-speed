@@ -22,5 +22,7 @@ public class Player : MonoBehaviour
         }
         if(Input.GetKey(KeyCode.S)) vehicle.Brake();
         vehicle.Turn(Input.GetAxis("Horizontal"));
+
+        vehicle.speedNumber.SetText((vehicle.speed * 10).ToString("0"));
     }
 }

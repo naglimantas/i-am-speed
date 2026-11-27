@@ -13,7 +13,6 @@ public class Vehicle : MonoBehaviour
     public float speed;
     public float turnSpeed;
     public float speedRatio;
-    float fakeSpeed;
     public AnimationCurve enginePitchCurve;
     public TMP_Text speedNumber;
 
@@ -47,9 +46,6 @@ public class Vehicle : MonoBehaviour
         var y = rb.velocity.y;
         rb.velocity = transform.forward * speed;
         rb.velocity = new Vector3(rb.velocity.x, y, rb.velocity.z);
-
-        fakeSpeed = speed * 10;
-        speedNumber.SetText(fakeSpeed.ToString());
     }
 
     public void Turn(float side)
