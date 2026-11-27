@@ -15,7 +15,7 @@ public class Brain : MonoBehaviour
     void Start()
     {
         vehicle = GetComponent<Vehicle>();
-        target = path.GetClosestPoint(transform.position);
+        target = path.GetNextPoint(path.GetClosestPoint(transform.position));
     }
 
     void Update()

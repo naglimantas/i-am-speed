@@ -97,8 +97,8 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 0}
-  m_LightingSettings: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: 4549bc4163117e44eaf992cdd76ef403, type: 2}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: 66e0193333e159146b577827191c810e, type: 2}
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -601,7 +601,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   winEffect: {fileID: 1688495470}
   loseEffect: {fileID: 1481289424}
-  laps: 0200000002000000020000000200000002000000
+  lapText: {fileID: 2105439340}
+  laps: 0000000000000000000000000000000000000000
 --- !u!65 &259262075
 BoxCollider:
   m_ObjectHideFlags: 0

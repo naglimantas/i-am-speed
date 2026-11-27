@@ -11,6 +11,8 @@ public class LapCounter : MonoBehaviour
 {
     public GameObject winEffect;
     public GameObject loseEffect;
+    public TMP_Text lapText;
+    bool raceOver;
 
     //laps
     public int[] laps;
@@ -22,8 +24,14 @@ public class LapCounter : MonoBehaviour
         print(index);
         laps[index] += 1;
 
-        if (laps[index] == 3)
+        if (other.gameObject.name.Contains("Player") && laps[index] <= 3)
         {
+            lapText.SetText(laps[index] + "/3");
+        }
+
+        if (laps[index] == 3 && !raceOver)
+        {
+            raceOver = true;
             if (other.gameObject.name.Contains("Player"))
             {
                 winEffect.SetActive(true);
